@@ -41,7 +41,7 @@ I'm a final-year Electronics and Communication Engineering student interested in
 ## Education
 
 **B.Tech, Electronics and Communication Engineering**
-PES University | Expected 2027
+PES University | 2027
 
 ## Connect With Me
 
